@@ -3,9 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home</title>
+  <title><%= RESTAURANT.name %></title>
 </head>
 <body>
   <h1>Home Page</h1>
+  <h2>Restaurant: <%= RESTAURANT.name %></h2>
+  <h2>Address: <%= RESTAURANT.address %></h2>
+  <h2>Phone: <%= RESTAURANT.phone %></h2>
+
+  <% if (RESTAURANT.isOpen) {%>
+    <h3>Yes we are open!</h3>
+  <% } else { %>
+    <h3>Sorry, we are closed.</h3>
+  <% } %>
 </body>
 </html>

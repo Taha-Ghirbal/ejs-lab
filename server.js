@@ -51,7 +51,7 @@ const RESTAURANT = {
 }
 
 app.get('/', (req, res) => {
-  res.render('home', RESTAURANT);
+  res.render('home.ejs', {RESTAURANT});
 });
 
 app.listen(3000);
